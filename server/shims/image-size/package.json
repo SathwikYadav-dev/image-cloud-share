@@ -1,0 +1,11 @@
+{
+  "name": "image-size",
+  "version": "2.0.3",
+  "description": "image-size shim using probe-image-size",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "dependencies": {
+    "probe-image-size": "7.2.3"
+  }
+}
